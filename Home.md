@@ -4,4 +4,4 @@ Welcome to the AntMooreWebDev.github.io wiki!
 
 `{DateTime.Now:dd-MM-yyyy}`
 
-`ReFit` ([🔗](https://github.com/reactiveui/refit))
+`ReFit` [🔗](https://github.com/reactiveui/refit)
